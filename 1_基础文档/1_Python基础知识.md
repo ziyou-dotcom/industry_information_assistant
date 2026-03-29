@@ -627,5 +627,13 @@ except ValueError as e:
 
 ---
 
+---
+
+## 阅读导航
+
+> **下篇预告**：[2.1_DeepResearch项目全景架构.md](../2_架构总览/2.1_DeepResearch项目全景架构.md) - 了解 DeepResearch V2 项目整体架构
+
+---
+
 > 文档版本：1.0
 > 最后更新：2026-03-29
